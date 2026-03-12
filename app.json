@@ -18,8 +18,8 @@
       "**/*"
     ],
     "android": {
+      "package": "com.roger.integracionplugins",
       "adaptiveIcon": {
-        "package": "com.roger.integracionplugins",
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
